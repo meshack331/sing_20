@@ -1,0 +1,130 @@
+body{
+    background:
+     linear-gradient(to top, gold,black);
+     color: white;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+     
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    text-decoration: none;
+    background: linear-gradient(gold ,white);
+    color: black;
+    padding: 10px 5px;
+    border-radius: 10px;
+    align-items: center;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+}
+.form{
+ label {
+    color: white;
+    display: block;
+    margin-top: 15px;
+}
+
+input, select {
+    width: 50%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+
+}
+button {
+    background-color: gold;
+    align-items: center;
+    width: 10%;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+ul li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+ol li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.sing {
+    display: flex;
+    flex-direction: column;
+   gap: 20px; 
+   background-color: black;
+
+}
+.sing img{
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.social-icons{
+     color: gold;
+}
+.span{
+    text-decoration: none;
+    color: gold;
+    background-color: black;
+
+}
+.img{
+    display: block;
+    justify-content:row ;
+    border-radius: 10px;
+
+}
+img{
+    border-radius: 20px;
+}
+.bt{
+    background-color:none;
+}
+button :hover{
+    background: linear-gradient(gold,black);
+}
+img :hover{
+    box-shadow: 0px 3px 30px;
+}
+.call{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNicFmfPRR_q-LpWNtXD45RHPjxWzfkkuX5SK0ByRdVQ&s=10)
+    
+    
+
+}
+strong{
+    color: gold;
+}
+.call{
+    color: black;
+                                                                                                  
+}
+.song{
+    background: linear-gradient(to right black ,white);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    background-color: black;
+    color: gold;
+
+}
